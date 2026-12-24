@@ -1,0 +1,184 @@
+.page-wrapper main#contact {
+  padding: 0rem;
+}
+
+main#contact .content-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  min-height: 80vh;
+}
+.page-wrapper main#contact .sm-heading {
+  margin-top: 2.5rem;
+  width: auto;
+  padding: 0.7rem;
+  background-color: rgba(210, 210, 220, .3);
+  color: #fff;
+  text-shadow: 0px 0px 0px white;
+}
+.page-wrapper main#contact .sm-heading .sm-heading-inside {
+  padding: 0.7rem 0.9rem;
+  margin: 0;
+  background-color: rgba(110, 110, 120, .1);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+main#contact .contact-intro p{
+    font-size:1.1rem;
+    line-height:1.8;
+    color:rgb(47, 52, 71);
+    margin-bottom:2.5rem;
+    max-width:32rem;
+}
+
+main#contact .contact-details{
+  grid-area: cards;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+main#contact .contact-card{
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 1.5rem 2rem 1.5rem 2.5rem;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(2px);
+  transition: .35s ease;
+}
+
+main#contact .contact-card:hover{
+    border-color:rgba(255,255,255,.35);
+    background:rgba(255,255,255,.06);
+}
+main#contact .contact-card h4{
+    display:flex;
+    align-items:center;
+    margin-bottom:1rem;
+    font-size:1rem;
+    letter-spacing:2px;
+    font-weight:500;
+}
+main#contact .contact-card i{
+    margin-right:.7rem;
+    width:20px;
+    text-align:center;
+}
+main#contact .contact-card a{
+    color:rgba(86,97,115,.85);
+    text-decoration:none;
+    transition:.3s;
+}
+
+main#contact .contact-card a:hover{
+    color:rgb(186,197,212);
+}
+main#contact .contact-card p{
+    margin:0;
+    color:rgba(86,97,115,.85);
+    line-height:1.6;
+}
+main#contact .contact-form-container{
+  grid-area: form;
+  width: 100%;
+}
+main#contact .contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, .22);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  border: 1px solid rgba(255, 255, 255, .45);
+  border-radius: 4px;
+}
+
+main#contact .contact-form input,
+main#contact .contact-form textarea {
+  width: 100%;
+  padding: 1rem 2rem;
+  font-family: "Raleway", sans-serif;
+  font-size: 1rem;
+  color: rgb(47, 52, 71);
+  background: rgba(255, 255, 255, .45);
+  border: 1px solid rgba(255, 255, 255, .4);
+  border-radius: 3px;
+  outline: none;
+  transition: ;
+    border .3s ease,
+    background .3s ease;
+}
+main#contact .contact-form input::placeholder, 
+main#contact .contact-form textarea::placeholder {
+ color: rgba(47, 52, 71, .65);  
+}
+main#contact .contact-form input:focus,
+main#contact .contact-form textarea:focus {
+  background:rgba(255,255,255,.55);
+  border-color:rgb(87,96,132);
+}
+main#contact .contact-form button {
+  align-self:flex-start;
+  padding:.9rem 2rem;
+  font-family:"Raleway", sans-serif;
+  font-size:1rem;
+  letter-spacing:2px;
+  color:white;
+  background: rgba(55,60,75,.95);
+  border: 1px solid rgba(255,255,255, 1);
+  box-shadow: 0 0 5px rgba(255,255,255, 1);
+  border-radius:3px;
+  cursor:pointer;
+  transition: background .3s ease, border .3s ease;
+}
+main#contact .contact-form button:hover {
+  background: rgb(47,52,71);
+  border: 2px solid rgba(255,255,255, 1);
+}
+main#contact #form-status {
+  min-height:1.2rem;
+  font-size:.9rem;
+  color:rgb(47,52,71);
+  letter-spacing:1px;
+}
+main#contact .contact-grid{
+    display:grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas: "intro form" "cards cards";
+    gap:4rem;
+    align-items:center;
+    margin-top:2rem;
+}
+main#contact .contact-intro{
+  grid-area: intro;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    height:100%;
+}
+main#contact .contact-intro h3{
+    font-size:2rem;
+    font-weight:300;
+    letter-spacing:2px;
+    color:white;
+    margin-bottom:2rem;
+}
+
+@media screen and (max-width: 798px) {
+  main#contact {
+    padding: 2rem 1rem;
+  }
+  main#contact .contact-grid{
+    grid-template-columns: 1fr;
+    grid-template-areas: "intro" "form" "cards";
+    gap: 3rem;
+  }
+}
+
