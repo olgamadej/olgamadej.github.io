@@ -39,6 +39,7 @@ main#contact .contact-details{
   justify-content: space-evenly;
   flex-wrap: wrap;
   gap: 2rem;
+  margin-bottom: 3rem;
 }
 main#contact .contact-card{
   display: inline-flex;
