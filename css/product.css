@@ -248,6 +248,10 @@
   border-bottom: none;
 }
 
+.ds-offer-custom {
+  transform: translateY(0rem);
+}
+
 .ds-offer-price {
   font-family:
     "Courier New",
@@ -546,7 +550,7 @@
 /* Product Features */
 .product-features-section {
   padding-top: 6rem;
-  padding-bottom: 9rem;
+  padding-bottom: 4rem;
 }
 .product-features-section
 .product-section-heading {
@@ -608,8 +612,8 @@
   color: rgba(47, 52, 71, 0.75);
 }
 .product-purchase-section {
-  padding-top: 7rem;
-  padding-bottom: 8rem;
+  padding-top: 6rem;
+  padding-bottom: 4rem;
   display: flex;
   justify-content: center;
 }
@@ -631,7 +635,7 @@
     0 20px 70px
     rgba(30, 35, 55, 0.12);
 }
-.purchase-content p {
+#product-page .purchase-content p {
   margin-top: 1.5rem;
   color: rgba(47, 52, 71, 0.75);
 }
@@ -639,12 +643,13 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
   margin-top: 3rem;
   gap: 0.5rem;
 }
 .purchase-button {
   position: relative;
-  width: 100%;
+  width: 40%;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -707,6 +712,16 @@
     translateX(-4px);
 }
 
+/* Product 2 - Let's Talk button positioning */
+.product-talk-button {
+  position: relative;
+  top: auto;
+  right: auto;
+  width: 100%;
+  margin: 1.5rem auto 0;
+  padding: 1.5rem 0.7rem;
+}
+
 @media screen and (max-width: 1100px) {
 
   .product-video-section,
@@ -735,11 +750,19 @@
   .product-features-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+  .ds-offer-custom {
+    transform: translateY(-1.33rem);
+  }
   
   .product-feature,
   .product-feature:nth-child(4),
   .product-feature:nth-child(5) {
     grid-column: auto;
+  }
+  .product-feature:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 0.5rem);
   }
   .ds-frame-desktop {
     width: min(640px, 86vw);
@@ -829,6 +852,9 @@
 
   .ds-offer {
     width: 100%;
+  }
+  .ds-offer-custom {
+    transform: translateY(0rem);
   }
   #product-page {
     overflow-x: hidden;
