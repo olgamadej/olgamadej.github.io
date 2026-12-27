@@ -22,7 +22,7 @@
       '<span class="ds-dot"></span>' +
       '<span class="ds-dot"></span>' +
       '<span class="ds-dot"></span>' +
-      '<span class="ds-url">suenarte.studio/product-1</span>',
+      '<span class="ds-url">suenartetools.club/tutor-marketplace</span>',
     tablet: '<span class="ds-cam"></span>',
     mobile: '<span class="ds-notch"></span>'
   };
