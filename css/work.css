@@ -1,62 +1,226 @@
+
+/* =========================================================
+   WORK PAGE
+   ========================================================= */
+
 main#work {
-  padding: 0;
+  padding: 4rem 0 0 0;
   margin: 0;
 }
+
+main#work .content-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 2rem 4rem;
+}
+
+main#work .lg-heading-top {
+  padding-top: 5rem;
+}
+
 main#work .sm-heading {
   display: inline-block;
-  margin-bottom: 2.5rem;
   width: auto;
   margin-top: 3.5rem;
+  margin-bottom: 2.5rem;
 }
+
 main#work .sm-heading .sm-heading-wrapper {
   align-items: flex-start;
 }
+
+/* =========================================================
+   PROJECT LIST
+   ========================================================= */
+
 main#work .projects {
-  display: grid;
-  grid-gap: 0.7rem;
-  grid-template-columns: repeat(2, 1fr);
-}
-main#work .projects .project {
-  opacity: 0;
-  margin: 0.2rem;
-  transform: scale(0.2);
-  transition: 0.7s all ease-in-out;
-  padding-bottom: 0.9rem;
-  z-index: -10;
-}
-main#work .projects .appearing-project {
-  opacity: 1;
-  transform: translateY(0px) scale(1);
-  z-index: 100;
-}
-main#work .projects img, main#work .projects video {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
   width: 100%;
-  border: 16px rgba(67.313559322, 74.4745762712, 101.686440678, 0.2) solid;
+  padding-top: 6rem;
 }
-main#work .projects img:hover, main#work .projects video:hover {
-  opacity: 0.5;
-  border-color: rgb(186, 197, 212);
-  transition: all 0.5s ease-out;
+
+/* =========================================================
+   PROJECT CARD
+   ========================================================= */
+
+.work-project-card {
+  width: 100%;
+  padding: 1.5rem;
+  background: linear-gradient(
+    to bottom left,
+    rgba(255, 255, 255, 0.5) 0%,
+    rgba(252, 252, 252, 0.08) 70%,
+    rgba(55, 55, 55, 0.03) 100%
+  );
+  border: 1px solid rgba(100, 125, 150, 0.25);
+  box-shadow: 0 0 3px 1px rgba(100, 125, 150, 0.3);
 }
-main#work .projects embed {
+
+/* =========================================================
+   MEDIA + SUITABILITY
+   ========================================================= */
+
+.work-project-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(220px, 0.8fr);
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.work-project-media {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: rgba(160, 192, 220, 0.2);
+  border: 1px solid rgba(120, 145, 170, 0.3);
+}
+
+.work-project-media a {
+  display: block;
   width: 100%;
   height: 100%;
 }
-main#work .projects a {
-  text-align: center;
+
+.work-project-media img,
+.work-project-media video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-@media screen and (max-width: 798px) {
-  main#work {
-    padding: 0;
+
+.work-project-suitable {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1.5rem;
+  background: rgba(100, 125, 150, 0.06);
+  border-left: 2px solid rgba(100, 125, 150, 0.35);
+}
+
+.work-project-suitable h3 {
+  margin: 0 0 1.2rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--primary-color);
+}
+
+.work-project-suitable ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.work-project-suitable li {
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+/* =========================================================
+   PROJECT INFORMATION
+   ========================================================= */
+
+.work-project-info {
+  margin-top: 1.3rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(100, 125, 150, 0.25);
+}
+
+.work-project-info h2 {
+  margin: 0 0 0.6rem;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.work-project-info p {
+  max-width: 850px;
+  margin: 0 0 0.8rem;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--text-color);
+}
+
+.work-project-link {
+  display: inline-block;
+  margin-top: 0.2rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.work-project-link:hover {
+  color: var(--secondary-color);
+  transform: translateX(3px);
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media screen and (max-width: 900px) {
+  main#work .content-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
   }
-  main#work .lg-heading {
-    font-size: 1.9rem;
+
+  .work-project-main {
+    grid-template-columns: minmax(0, 1.3fr) minmax(200px, 0.8fr);
+    gap: 1.2rem;
   }
+
+  .work-project-card {
+    padding: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  main#work .content-container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
   main#work .sm-heading {
     margin-top: 3rem;
   }
+
   main#work .projects {
-    grid-template-columns: 1fr;
+    gap: 1.5rem;
   }
-  
+
+  .work-project-card {
+    padding: 0.9rem;
+  }
+
+  .work-project-main {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .work-project-suitable {
+    padding: 1rem;
+    border-left: none;
+    border-top: 2px solid rgba(100, 125, 150, 0.35);
+  }
+
+  .work-project-suitable h3 {
+    margin-bottom: 0.8rem;
+  }
+
+  .work-project-suitable li {
+    margin-bottom: 0.5rem;
+  }
+
+  .work-project-info h2 {
+    font-size: 1.05rem;
+  }
 }
