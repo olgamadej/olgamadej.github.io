@@ -1,4 +1,4 @@
-@charset "UTF-8"; 
+@charset "UTF-8";
 @import url("https://fonts.googleapis.com/css?family=Dosis:200,400");
 :root {
   --background: rgb(234, 243, 250);
@@ -634,6 +634,7 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
   padding: 1.7rem 0.7rem;
   width: 40%;
 }
@@ -642,6 +643,7 @@ a {
   align-items: center;
   justify-content: center;
   padding: 0.1rem;
+  width: 45%;
 }
 
 .btn-front-container .work-btn span {
@@ -823,7 +825,7 @@ main#contact .contact-btn, main .work-btn{
     display: inline-flex;
     justify-content: center;
     align-items: center;
-    width: fit-content;
+    width: 100%;
     padding:1rem 2rem;
     text-decoration:none;
     color:white;
