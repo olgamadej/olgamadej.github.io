@@ -1,14 +1,13 @@
 /* =========================================================
-   DEVICE STAGE
-   Drives the responsive-showcase device switcher on product pages.
+  DEVICE STAGE
+  Drives the responsive-showcase device switcher on product pages.
 
-   Expects, per device, images named:
-     img/phone1.png  ... img/phone7.png
-     img/tablet1.png ... img/tablet7.png
-     img/front1.png  ... img/front7.png
+  Product 3 image counts:
+    mobile: 2
+    tablet: 3
+    desktop: 3
 
-   Update COUNTS below if you end up with more or fewer than 7
-   per device.
+  Images are stored in img/mscimath/.
    ========================================================= */
 
 (function () {
@@ -22,7 +21,7 @@
       '<span class="ds-dot"></span>' +
       '<span class="ds-dot"></span>' +
       '<span class="ds-dot"></span>' +
-      '<span class="ds-url">suenarte.studio/product-1</span>',
+      '<span class="ds-url">suenartetools.club/science-in-motion</span>',
     tablet: '<span class="ds-cam"></span>',
     mobile: '<span class="ds-notch"></span>'
   };
