@@ -143,7 +143,7 @@
   height: auto;
   border: 1px solid
     rgba(47, 52, 71, 0.25);
-    border-radius: 2px;
+  border-radius: 2px;
   background: #111;
 }
 .product-description-section {
@@ -541,7 +541,6 @@
   padding-bottom: 1rem;
   width: 100%;
   text-align: center;
-  padding-bottom: 1rem;
   font-size: 0.6rem;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -552,21 +551,27 @@
   padding-top: 6rem;
   padding-bottom: 4rem;
 }
+
 .product-features-section
 .product-section-heading {
   margin-bottom: 4rem;
 }
+
 .product-features-grid {
-  display: grid;
-  grid-template-columns:
-    repeat(6, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.2rem;
+  width: 100%;
 }
 
 .product-feature {
   position: relative;
-  grid-column: span 2;
+  flex: 0 0 300px;
   min-height: 250px;
+  width: 300px;
+  min-width: 300px;
+  box-sizing: border-box;
   padding: 2rem 1.5rem;
   background: rgba(255, 255, 255, 0.12);
   border: 1px solid
@@ -577,19 +582,6 @@
     transform 0.35s ease,
     background 0.35s ease,
     border-color 0.35s ease;
-}
-.product-feature:hover {
-  transform: translateY(-6px);
-  background: rgba(255, 255, 255, 0.2);
-  border-color:
-    rgba(255, 255, 255, 0.65);
-}
-.product-feature:nth-child(4) {
-  grid-column: 2 / span 2;
-}
-
-.product-feature:nth-child(5) {
-  grid-column: 4 / span 2;
 }
 .feature-number {
   display: block;
@@ -747,22 +739,8 @@
   .product-description-grid {
     gap: 3rem;
   }
-  .product-features-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
   .ds-offer-custom {
     transform: translateY(-1.33rem);
-  }
-  
-  .product-feature,
-  .product-feature:nth-child(4),
-  .product-feature:nth-child(5) {
-    grid-column: auto;
-  }
-  .product-feature:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    justify-self: center;
-    width: calc(50% - 0.5rem);
   }
   .ds-frame-desktop {
     width: min(640px, 86vw);
@@ -934,7 +912,6 @@
     padding-bottom: 5rem;
   }
   .product-features-grid {
-    grid-template-columns: 1fr;
     gap: 1rem;
   }
   .product-feature {
