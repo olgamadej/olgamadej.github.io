@@ -1,3 +1,4 @@
+
 // Toggle Chatbot
 const chatbotToggle = document.querySelector("#chatbot-toggle");
 const container = document.querySelector("#chatbot-container");
@@ -6,7 +7,7 @@ const chatbot = document.querySelector("#chatbot");
 let showChatbot = false;
 
 window.addEventListener("load", () => {
-	fetch("https://api.suenartetools.club/health", {
+	fetch("https://suenartetools-backend.netlify.app/health", {
 		method: "GET",
 		mode: "cors",
 		cache: "no-store"
@@ -554,7 +555,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 	try {
 		console.log("Sending payload:", payload);
-		const response = await fetch("https://api.suenartetools.club/contact", {
+		const response = await fetch("https://suenartetools-backend.netlify.app/contact", {
 			method: "POST",
 			headers: {
 				"Content-Type": "application/json",
